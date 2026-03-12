@@ -7,12 +7,18 @@ DEFAULT_CONFIG: dict = {
     "num_workers": 4,
 
     # ---- modelo simple (1 backbone)
-    "model_name": "resnet152",     # <- backbone único (timm)
+    "model_names": [
+    "resnet50",
+    "resnet152",
+    "convnext_base",
+    "swinv2_base_window8_256",
+    "hf-hub:MahmoodLab/UNI"
+    ],   # <- backbone único (timm)
     "pretrained": True,
     "num_classes": 3,
 
     # ---- entrenamiento
-    "num_epochs": 30,
+    "num_epochs": 100,
     "learning_rate": 3e-4,
     "weight_decay": 1e-2,
     "step_size": 15,
