@@ -1,0 +1,14 @@
+artifact_uri: file:///home/kmtorres/Documentos/Documents/PROYECTOS/PROYECTOS_ALMA/ALMA/modelos_individuales/alma_resnet156/mlruns/298955919927997176/11c742180f2a45e29f0b4d125d48669c/artifacts
+end_time: 1773336179880
+entry_point_name: ''
+experiment_id: '298955919927997176'
+lifecycle_stage: active
+run_id: 11c742180f2a45e29f0b4d125d48669c
+run_name: 20260312_122222_1a5c33f2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773336142310
+status: 4
+tags: []
+user_id: kmtorres
